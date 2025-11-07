@@ -1,0 +1,98 @@
+.profile-page {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  gap: 24px;
+  padding: 32px 64px;
+  background: #f6f8fa;
+  min-height: 100vh;
+}
+
+.sidebar {
+  position: sticky;
+  top: 24px;
+  align-self: start;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.tabs {
+  display: flex;
+  gap: 24px;
+  border-bottom: 1px solid #d0d7de;
+  font-weight: 500;
+}
+
+.tab {
+  padding-bottom: 12px;
+  cursor: pointer;
+  color: #57606a;
+  border-bottom: 2px solid transparent;
+  text-decoration: none;
+}
+
+.tab.active {
+  color: #24292f;
+  border-bottom-color: #fd8c73;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  padding: 16px;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #24292f;
+  margin-bottom: 16px;
+}
+
+.repo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.repo-card {
+  border: 1px solid #d8dee4;
+  border-radius: 6px;
+  padding: 12px;
+  transition: box-shadow 0.2s;
+  background: #f6f8fa;
+}
+
+.repo-card:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.repo-name {
+  font-weight: 600;
+  color: #0969da;
+  margin-bottom: 6px;
+}
+
+.repo-desc {
+  color: #57606a;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.repo-meta {
+  font-size: 13px;
+  color: #57606a;
+  display: flex;
+  gap: 12px;
+}
+
+@media (max-width: 900px) {
+  .profile-page {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+}

@@ -1,0 +1,37 @@
+<div class="profile-page">
+
+  <aside class="sidebar">
+    <app-profile-panel [user]="user"></app-profile-panel>
+  </aside>
+
+
+  <main class="content">
+
+
+    <section class="section card">
+      <h3 class="section-title">Popular repositories</h3>
+      <div class="repo-grid">
+        <div class="repo-card" *ngFor="let repo of repos | slice:0:6">
+          <div class="repo-name">{{ repo.name }}</div>
+          <div class="repo-desc">{{ repo.description }}</div>
+          <div class="repo-meta">
+            <span *ngIf="repo.language">{{ repo.language }}</span>
+            <span>★ {{ repo.stargazers_count }}</span>
+          </div>
+        </div>
+      </div>
+    </section>
+        <section class="section card">
+      <h3 class="section-title">Contribution activity</h3>
+      <app-heatmap [days]="contributions"></app-heatmap>
+    </section>
+    <section class="section">
+  <app-activity-overview></app-activity-overview>
+</section>
+
+<section class="section">
+  <app-contribution-activity></app-contribution-activity>
+</section>
+
+  </main>
+</div>

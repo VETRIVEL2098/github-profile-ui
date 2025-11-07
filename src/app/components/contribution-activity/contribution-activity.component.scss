@@ -1,0 +1,34 @@
+.contribution-activity {
+  background: #fff;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  padding: 16px;
+  .activity-item {
+    margin-bottom: 16px;
+    .date {
+      font-size: 14px;
+      color: #57606a;
+      margin-bottom: 4px;
+    }
+    .details {
+      background: #f6f8fa;
+      border-radius: 6px;
+      padding: 8px 12px;
+      font-size: 14px;
+      ul {
+        margin: 8px 0 0 16px;
+        padding: 0;
+      }
+    }
+  }
+
+  .show-more {
+    border: 1px solid #d0d7de;
+    background: #f6f8fa;
+    border-radius: 6px;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #24292f;
+  }
+}

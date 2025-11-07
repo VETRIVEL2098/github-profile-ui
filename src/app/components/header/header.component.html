@@ -1,0 +1,51 @@
+<header class="gh-header">
+  <div class="gh-left">
+    <div class="brand">
+      <img style="background-color: white;" src="assets/icons/github-mark.svg" alt="GitHub logo" class="logo" />
+      <span class="brand-name">GitHub</span>
+    </div>
+
+    <nav class="main-nav">
+      <a
+        class="nav-item"
+        *ngFor="let tab of tabs"
+        [class.active]="tab === activeTab"
+        (click)="setActive(tab)"
+      >
+        {{ tab }}
+      </a>
+    </nav>
+  </div>
+
+  <div class="gh-center">
+    <div class="search-box">
+      <input type="text" placeholder="Search or jump to..." />
+      <span class="slash">/</span>
+    </div>
+  </div>
+
+  <div class="gh-right">
+    <button class="icon-btn" title="Notifications">
+      <img src="assets/icons/bell.svg" alt="bell" />
+    </button>
+    <button class="icon-btn" title="Create new">
+      <img src="assets/icons/plus.svg" alt="plus" />
+    </button>
+    <button class="avatar-btn">
+      <img src="assets/icons/avatar.svg" alt="User avatar" />
+    </button>
+  </div>
+</header>
+
+
+<section class="tab-content">
+  <ng-container [ngSwitch]="activeTab">
+    <div *ngSwitchCase="'Overview'">
+      <app-profile-page></app-profile-page>
+    </div>
+    <div *ngSwitchCase="'Repositories'" class="empty-state">No repositories to display</div>
+    <div *ngSwitchCase="'Projects'" class="empty-state">No projects to display</div>
+    <div *ngSwitchCase="'Packages'" class="empty-state">No packages to display</div>
+    <div *ngSwitchCase="'Stars'" class="empty-state">No starred items</div>
+  </ng-container>
+</section>

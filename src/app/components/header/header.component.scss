@@ -1,0 +1,153 @@
+.gh-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #24292f;
+  color: #fff;
+  padding: 8px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  .logo {
+    width: 28px;
+    height: 28px;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .brand-name {
+    font-weight: 600;
+    font-size: 18px;
+    color: #fff;
+  }
+
+  .main-nav {
+    display: flex;
+    gap: 16px;
+    margin-left: 32px;
+
+    .nav-item {
+      color: #c9d1d9;
+      text-decoration: none;
+      font-size: 14px;
+      padding: 4px 0;
+      border-bottom: 2px solid transparent;
+      transition: all 0.2s;
+      cursor: pointer;
+
+      &:hover {
+        color: #fff;
+      }
+
+      &.active {
+        color: #fff;
+        border-bottom-color: #fd8c73;
+      }
+    }
+  }
+
+  .gh-center {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+
+    .search-box {
+      position: relative;
+      input {
+        width: 360px;
+        background: #0d1117;
+        border: 1px solid #30363d;
+        color: #c9d1d9;
+        padding: 5px 28px 5px 8px;
+        border-radius: 6px;
+        font-size: 13px;
+        outline: none;
+
+        &::placeholder {
+          color: #8b949e;
+        }
+      }
+
+      .slash {
+        position: absolute;
+        right: 8px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #6e7681;
+        font-size: 12px;
+        pointer-events: none;
+      }
+    }
+  }
+
+  .gh-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    .icon-btn {
+      background: none;
+      border: none;
+      padding: 4px;
+      cursor: pointer;
+      img {
+        width: 18px;
+        filter: invert(1);
+      }
+    }
+
+    .avatar-btn img {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: 1px solid #444c56;
+    }
+  }
+}
+
+.main-nav {
+  display: flex;
+  gap: 16px;
+  margin-left: 32px;
+
+  .nav-item {
+    color: #c9d1d9;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 4px 0;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s;
+    cursor: pointer;
+
+    &:hover {
+      color: #fff;
+    }
+
+    &.active {
+      color: #fff;
+      border-bottom-color: #fd8c73;
+    }
+  }
+}
+
+.tab-content {
+  padding: 24px 48px;
+  background: #f6f8fa;
+  min-height: calc(100vh - 60px);
+}
+
+.empty-state {
+  padding: 48px;
+  background: #fff;
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 16px;
+  color: #57606a;
+  font-weight: 500;
+}

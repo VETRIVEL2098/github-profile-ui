@@ -1,0 +1,17 @@
+<div class="profile card" *ngIf="user">
+  <div class="avatar-row">
+    <img [src]="user.avatar_url" alt="avatar" />
+    <div class="meta">
+      <h2>{{user.name || user.login}}</h2>
+      <p class="login">{{user.login}}</p>
+      <p class="bio">{{user.bio}}</p>
+    </div>
+  </div>
+
+  <ul class="info">
+    <li *ngIf="user.company">{{user.company}}</li>
+    <li *ngIf="user.location">{{user.location}}</li>
+    <li *ngIf="user.blog"><a [href]="user.blog" target="_blank">{{user.blog}}</a></li>
+    <li>Followers: {{user.followers}} • Following: {{user.following}}</li>
+  </ul>
+</div>

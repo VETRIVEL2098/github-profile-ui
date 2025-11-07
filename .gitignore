@@ -1,0 +1,8 @@
+# Angular & Node
+/node_modules
+/dist
+/tmp
+/.angular
+/.vscode
+/.idea
+src/environments/environment*.ts

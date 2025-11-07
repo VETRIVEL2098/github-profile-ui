@@ -1,0 +1,56 @@
+.profile {
+  background: #fff;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  padding: 16px;
+  text-align: center;
+}
+
+.avatar-row {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.avatar-row img {
+  width: 240px;
+  border-radius: 50%;
+  border: 1px solid #d0d7de;
+}
+
+.meta h2 {
+  margin: 8px 0 0;
+  font-size: 24px;
+}
+
+.login {
+  color: #57606a;
+  font-size: 16px;
+}
+
+.bio {
+  font-size: 14px;
+  color: #24292f;
+  margin: 12px 0;
+}
+
+.info {
+  text-align: left;
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+  color: #57606a;
+}
+
+.info li {
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.info a {
+  color: #0969da;
+  text-decoration: none;
+}

@@ -1,0 +1,15 @@
+<div class="contribution-activity card">
+  <h3 class="section-title">Contribution activity</h3>
+
+  <div class="activity-item" *ngFor="let item of activities">
+    <div class="date">{{ item.date }}</div>
+    <div class="details">
+      <strong>{{ item.title }}</strong>
+      <ul>
+        <li *ngFor="let repo of item.repos">{{ repo }}</li>
+      </ul>
+    </div>
+  </div>
+
+  <button class="show-more">Show more activity</button>
+</div>
